@@ -1,0 +1,20 @@
+input, select, button{
+    font-family: inherit;
+}
+
+.addButton{
+    border: none;
+    background: none;
+    cursor: pointer;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 50%;
+    outline: none;
+
+    transition: color 0.2s, transform 0.2s ease;
+}
+
+.addButton:hover{
+    color: blueviolet;
+    transform: scale(1.5);
+}

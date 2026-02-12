@@ -1,0 +1,9 @@
+@font-face {
+    font-family: "Jost";
+    src: url(/src/assets/fonts/Jost-Regular.ttf);
+}
+
+body{
+    margin: 0;
+    font-family: "Jost";
+}

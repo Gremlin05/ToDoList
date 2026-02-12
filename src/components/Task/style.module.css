@@ -1,0 +1,59 @@
+:root{
+    --main-color: blueviolet;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--main-color);
+    margin-top: 2rem;
+    width: 75%;
+}
+
+.taskInfo{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    
+}
+
+.deleteButton{
+    border: none;
+    background-color: white;
+    margin: 0;
+    cursor: pointer;
+}
+
+.deleteIcon{
+    transition: color 0.2s, transform 0.3s ease;
+}
+
+.deleteButton:hover .deleteIcon{
+    color: red;
+    transform:scale(1.1);
+}
+
+.checkBox{
+    height: 1.5rem;
+    width: 1.5rem;
+    flex-shrink: 0;
+    accent-color: var(--main-color);
+    
+}
+
+p{
+    flex-grow: 1;
+}
+
+.wrapper{
+    display: flex;
+    justify-content: center;
+}
+
+.titleComplete{
+    text-decoration: line-through;
+    color: gray;
+}
+
